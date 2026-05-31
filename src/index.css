@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-school-50: #f0f3fa;
+  --color-school-100: #e1e7f5;
+  --color-school-200: #c2cfea;
+  --color-school-300: #94acdb;
+  --color-school-400: #5e82c7;
+  --color-school-500: #385cb0;
+  --color-school-600: #274492;
+  --color-school-700: #213778;
+  --color-school-800: #1e3064;
+  --color-school-900: #1c2b54;
+  --color-school-950: #111833;
+
+  --animate-fade-in: fadeIn 0.2s ease-out;
+  --animate-slide-up: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-slide-in-right: slideInRight 0.3s ease-out;
+
+  @keyframes fadeIn {
+    0% { opacity: 0; }
+    105% { opacity: 1; }
+  }
+  @keyframes slideUp {
+    0% { transform: translateY(15px); opacity: 0; }
+    105% { transform: translateY(0); opacity: 1; }
+  }
+  @keyframes slideInRight {
+    0% { transform: translateX(20px); opacity: 0; }
+    105% { transform: translateX(0); opacity: 1; }
+  }
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 172, 219, 0.4);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 92, 176, 0.6);
+}
+
+/* Glassmorphism card utility */
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(225, 231, 245, 0.6);
+}
+
+/* Smooth active state transitions */
+.btn-transition {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Page Entrance Animations */
+.animate-entrance {
+  animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
